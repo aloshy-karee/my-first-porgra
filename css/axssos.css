@@ -1,0 +1,133 @@
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+    background-image: url(../image/kareem3.jpg);
+}
+
+.hero {
+
+  height: 90vh;
+  position: relative;
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-direction: column;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  font-size: 50px;
+  animation: fadeIn 2s ease-in-out;
+
+}
+
+p {
+
+  font-size: 20px;
+
+  margin-bottom: 30px;
+
+  animation: fadeIn 3s ease-in-out;
+
+}
+
+.btn {
+
+  padding: 12px 25px;
+
+  background: #ff9800;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 30px;
+
+  font-size: 18px;
+
+  transition: 0.3s;
+
+}
+
+.btn:hover {
+
+  background: #ffb84d;
+
+}
+
+
+
+@keyframes fadeIn {
+
+  from {opacity: 0; transform: translateY(20px);}
+
+  to {opacity: 1; transform: translateY(0);}
+
+}
+
+
+/*من هانا الي شبدا*/
+span{
+  color: #8f7242;
+}
+h2,h1{ 
+     animation: fadeIn 2s ease-in-out;
+  color:   #f3f3f3;
+
+}
+
+
+
+#des{
+      margin-left: 300px;
+
+    display: flex;
+    margin-right: 100px;
+    margin-top: 50px;
+}
+img{
+    margin-top: 15px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 200px;
+    width: 200px;
+    box-shadow: rgb(33 56 58) 10px 10px 5px;
+  border-radius: 20px;
+ 
+  margin-bottom: 1rem;
+
+
+}
+fieldset:hover{
+  
+  transform: scale(1.05);
+
+}
+fieldset{
+    margin-right: 50px;  
+  border: 2px solid #11120e;;
+  border-radius: 52px;
+  padding: 5px;
+}
+
+#d1{
+    margin-bottom: 0px;
+    border-radius: 10px;
+    border-width: 4px;
+     height: 100%;
+}
+figure{
+       font-size: 20px;
+    color: #f9cdff;
+}
